@@ -24,7 +24,7 @@
 
   🎓 Formação Acadêmica: 
 
-  Estudante de Sistema de Informação - UNASP - 5/8 🤩
+  Estudante de Sistema de Informação - UNASP - 7/8 🤩
 
   Certificação Técnica em Analise e Desenvolvimento de Sistema - ETEC Hortolândia 😎
 

@@ -2,7 +2,7 @@
 
 <img src="assets/readme.gif" alt="Boas-vindas ao meu GitHub" width="100%" />
 
-<img src="assets/name.gif" alt="Hi, my name is Gabriela Alejandra" width="600" />
+<img src="assets/name.gif" alt="Hi, my name is Gabriela Alejandra" />
 
 ### Desenvolvedora Fullstack em evolução para DevOps
 
